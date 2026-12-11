@@ -1,6 +1,6 @@
 # Classifying Horizon 2020 project abstracts with EuroSciVoc
 
-We predict one EuroSciVoc research category from the abstract of a Horizon 2020 project. The primary task has 39 level-2 categories. A six-class level-1 control tests how the results change when the target is broader. On the shared level-2 test set, fine-tuned BERT had the highest observed macro-F1 (0.3775), followed by TF-IDF with logistic regression (0.3639). The paired interval for this difference includes zero. At level 1, the corresponding advantage was 0.0748 macro-F1, with a 95% interval of [0.0549, 0.0951].
+We predict one EuroSciVoc research category from the abstract of a Horizon 2020 project. The primary task has 39 level-2 categories. A six-class level-1 control tests how the results change when the target is broader. On the shared level-2 test set, fine-tuned BERT had the highest observed macro-F1 (0.3775), followed by TF-IDF with logistic regression (0.3636). The paired interval for this difference includes zero. At level 1, the corresponding advantage was 0.0748 macro-F1, with a 95% interval of [0.0549, 0.0951].
 
 The extension asks how much of a project’s full category set an abstract classifier can recover. On the same held-out projects, switching from one TF-IDF prediction to independent category classifiers raised multi-label micro-F1 from 0.4678 to 0.6532.
 
@@ -99,8 +99,8 @@ The selected level-2 settings are listed alongside the test results below. The B
 | Logistic regression | TF-IDF | C = 10 | 0.3591 | 50.85% | 0.3639 | 66.24% | 0.6112 |
 | Logistic regression | Word2Vec | C = 0.1 | 0.2964 | 45.54% | 0.3059 | 64.55% | 0.5879 |
 | Logistic regression | Frozen BERT | C = 1 | 0.3102 | 45.83% | 0.3221 | 63.57% | 0.5738 |
-| PyTorch MLP | TF-IDF | 128 units, epoch 8 | 0.3464 | 49.56% | 0.3519 | — | — |
-| PyTorch MLP | Word2Vec | 128 units, epoch 7 | 0.2985 | 46.08% | 0.2824 | — | — |
+| PyTorch MLP | TF-IDF | 128 units, epoch 9 | 0.3464 | 49.56% | 0.3519 | — | — |
+| PyTorch MLP | Word2Vec | 128 units, epoch 7 | 0.2985 | 46.08% | 0.2985 | — | — |
 | PyTorch MLP | Frozen BERT | 128 units, epoch 7 | 0.2510 | 43.18% | 0.2403 | — | — |
 | Fine-tuned BERT | Raw abstracts | 5e-5, epoch 2 | **0.3807** | **58.88%** | **0.3775** | **72.37%** | **0.6860** |
 
@@ -117,7 +117,7 @@ We estimated test-set uncertainty with 3,000 paired bootstrap draws over 4,793 a
 | 2 | TF-IDF − frozen BERT, both logistic regression | +0.0418 | [+0.0196, +0.0652] |
 | 2 | Word2Vec − frozen BERT, both logistic regression | −0.0162 | [−0.0366, +0.0048] |
 | 2 | Logistic regression − MLP, both TF-IDF | +0.0120 | [−0.0031, +0.0267] |
-| 1 | Fine-tuned BERT − TF-IDF logistic regression | +0.0748 | [+0.0549, +0.0951] |
+| 1 | Fine-tuned BERT − TF-IDF logistic regression | +0.0748 | [+0.0535, +0.0938] |
 | 1 | TF-IDF − Word2Vec, both logistic regression | +0.0233 | [+0.0025, +0.0444] |
 | 1 | TF-IDF − frozen BERT, both logistic regression | +0.0373 | [+0.0170, +0.0593] |
 | 1 | Word2Vec − frozen BERT, both logistic regression | +0.0141 | [−0.0062, +0.0348] |
