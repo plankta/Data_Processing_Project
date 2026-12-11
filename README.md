@@ -221,6 +221,11 @@ Launch a Python 3.12 notebook kernel from the repository root. The local require
 python -m pip install -r requirements.txt
 python -m spacy download en_core_web_sm
 ```
+### Download the fine-tuned Level-2 BERT checkpoint
+
+Download [`best_bert.zip`](https://github.com/plankta/Data_Processing_Project/releases/download/v1.0-submission/best_bert.zip) from the `v1.0-submission` release. Save the ZIP without extracting it in the repository root, next to `CORDIS_Final.ipynb`.
+
+To evaluate the released checkpoint, use the validation CSVs in `results_43/` and skip step 2 below. To retrain the model, follow step 2.
 
 | Step | Run and files |
 |---|---|
