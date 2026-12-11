@@ -1,0 +1,5 @@
+model,representation,learning_rate,epoch,val_accuracy,val_macro_f1
+Fine-tuned BERT,Raw abstracts,2e-05,1.0,0.5341951626355296,0.2840259245655398
+Fine-tuned BERT,Raw abstracts,2e-05,2.0,0.5646371976647206,0.3181993380974976
+Fine-tuned BERT,Raw abstracts,5e-05,1.0,0.5567139282735613,0.3361149351463718
+Fine-tuned BERT,Raw abstracts,5e-05,2.0,0.5932026688907422,0.3807305554983997

@@ -1,0 +1,465 @@
+true_label_l2,predicted_label_l2,relationship,errors
+biological sciences,basic medicine,Different parent,36
+"electrical engineering, electronic engineering, information engineering",computer and information sciences,Different parent,34
+basic medicine,biological sciences,Different parent,31
+basic medicine,clinical medicine,Sibling,29
+computer and information sciences,"electrical engineering, electronic engineering, information engineering",Different parent,29
+economics and business,computer and information sciences,Different parent,27
+earth and related environmental sciences,biological sciences,Sibling,25
+computer and information sciences,physical sciences,Sibling,23
+biological sciences,chemical sciences,Sibling,21
+physical sciences,biological sciences,Sibling,21
+chemical sciences,physical sciences,Sibling,20
+chemical sciences,environmental engineering,Different parent,18
+computer and information sciences,clinical medicine,Different parent,18
+environmental engineering,chemical sciences,Different parent,18
+biological sciences,clinical medicine,Different parent,17
+clinical medicine,basic medicine,Sibling,17
+clinical medicine,biological sciences,Different parent,15
+"electrical engineering, electronic engineering, information engineering",environmental engineering,Sibling,15
+"electrical engineering, electronic engineering, information engineering",physical sciences,Different parent,15
+mechanical engineering,"electrical engineering, electronic engineering, information engineering",Sibling,15
+mathematics,physical sciences,Sibling,14
+nanotechnology,physical sciences,Different parent,14
+physical sciences,computer and information sciences,Sibling,14
+chemical sciences,biological sciences,Sibling,13
+chemical sciences,materials engineering,Different parent,13
+computer and information sciences,biological sciences,Sibling,13
+environmental engineering,"electrical engineering, electronic engineering, information engineering",Sibling,13
+health sciences,biological sciences,Different parent,13
+basic medicine,health sciences,Sibling,12
+civil engineering,environmental engineering,Sibling,12
+computer and information sciences,mathematics,Sibling,12
+materials engineering,physical sciences,Different parent,12
+nanotechnology,materials engineering,Sibling,12
+political sciences,sociology,Sibling,12
+biological sciences,computer and information sciences,Sibling,11
+computer and information sciences,sociology,Different parent,11
+economics and business,biological sciences,Different parent,11
+environmental engineering,physical sciences,Different parent,11
+health sciences,basic medicine,Sibling,11
+mechanical engineering,materials engineering,Sibling,11
+physical sciences,"electrical engineering, electronic engineering, information engineering",Different parent,11
+computer and information sciences,economics and business,Different parent,10
+economics and business,sociology,Sibling,10
+environmental engineering,materials engineering,Sibling,10
+environmental engineering,social geography,Different parent,10
+health sciences,computer and information sciences,Different parent,10
+materials engineering,chemical sciences,Different parent,10
+physical sciences,basic medicine,Different parent,10
+political sciences,economics and business,Sibling,10
+"agriculture, forestry, and fisheries",biological sciences,Different parent,9
+basic medicine,computer and information sciences,Different parent,9
+biological sciences,"electrical engineering, electronic engineering, information engineering",Different parent,9
+chemical sciences,basic medicine,Different parent,9
+clinical medicine,computer and information sciences,Different parent,9
+computer and information sciences,basic medicine,Different parent,9
+economics and business,environmental engineering,Different parent,9
+environmental engineering,computer and information sciences,Different parent,9
+mathematics,computer and information sciences,Sibling,9
+medical biotechnology,biological sciences,Different parent,9
+physical sciences,mathematics,Sibling,9
+social geography,"electrical engineering, electronic engineering, information engineering",Different parent,9
+biological sciences,health sciences,Different parent,8
+biological sciences,medical biotechnology,Different parent,8
+civil engineering,social geography,Different parent,8
+environmental engineering,"agriculture, forestry, and fisheries",Different parent,8
+environmental engineering,biological sciences,Different parent,8
+environmental engineering,earth and related environmental sciences,Different parent,8
+materials engineering,environmental engineering,Sibling,8
+medical biotechnology,clinical medicine,Sibling,8
+physical sciences,chemical sciences,Sibling,8
+social geography,computer and information sciences,Different parent,8
+social geography,environmental engineering,Different parent,8
+sociology,computer and information sciences,Different parent,8
+sociology,economics and business,Sibling,8
+sociology,"electrical engineering, electronic engineering, information engineering",Different parent,8
+arts,history and archaeology,Sibling,7
+basic medicine,chemical sciences,Different parent,7
+biological sciences,"agriculture, forestry, and fisheries",Different parent,7
+biological sciences,physical sciences,Sibling,7
+earth and related environmental sciences,computer and information sciences,Sibling,7
+economics and business,"agriculture, forestry, and fisheries",Different parent,7
+economics and business,social geography,Sibling,7
+educational sciences,computer and information sciences,Different parent,7
+"electrical engineering, electronic engineering, information engineering",biological sciences,Different parent,7
+"electrical engineering, electronic engineering, information engineering",mechanical engineering,Sibling,7
+"electrical engineering, electronic engineering, information engineering",social geography,Different parent,7
+medical biotechnology,basic medicine,Sibling,7
+other humanities,history and archaeology,Sibling,7
+physical sciences,clinical medicine,Different parent,7
+physical sciences,earth and related environmental sciences,Sibling,7
+physical sciences,materials engineering,Different parent,7
+physical sciences,social geography,Different parent,7
+political sciences,computer and information sciences,Different parent,7
+chemical engineering,chemical sciences,Different parent,6
+chemical engineering,environmental engineering,Sibling,6
+computer and information sciences,environmental engineering,Different parent,6
+computer and information sciences,social geography,Different parent,6
+earth and related environmental sciences,chemical sciences,Sibling,6
+earth and related environmental sciences,environmental engineering,Different parent,6
+economics and business,"electrical engineering, electronic engineering, information engineering",Different parent,6
+environmental engineering,mechanical engineering,Sibling,6
+materials engineering,"agriculture, forestry, and fisheries",Different parent,6
+materials engineering,computer and information sciences,Different parent,6
+materials engineering,"electrical engineering, electronic engineering, information engineering",Sibling,6
+mechanical engineering,physical sciences,Different parent,6
+psychology,computer and information sciences,Different parent,6
+psychology,languages and literature,Different parent,6
+sociology,clinical medicine,Different parent,6
+animal and dairy science,"agriculture, forestry, and fisheries",Sibling,5
+basic medicine,"electrical engineering, electronic engineering, information engineering",Different parent,5
+basic medicine,medical biotechnology,Sibling,5
+biological sciences,economics and business,Different parent,5
+chemical sciences,clinical medicine,Different parent,5
+chemical sciences,social geography,Different parent,5
+clinical medicine,health sciences,Sibling,5
+clinical medicine,sociology,Different parent,5
+computer and information sciences,earth and related environmental sciences,Sibling,5
+computer and information sciences,health sciences,Different parent,5
+computer and information sciences,materials engineering,Different parent,5
+earth and related environmental sciences,political sciences,Different parent,5
+economics and business,chemical sciences,Different parent,5
+"electrical engineering, electronic engineering, information engineering",earth and related environmental sciences,Different parent,5
+health sciences,clinical medicine,Sibling,5
+languages and literature,history and archaeology,Sibling,5
+mechanical engineering,computer and information sciences,Different parent,5
+mechanical engineering,social geography,Different parent,5
+medical engineering,clinical medicine,Different parent,5
+psychology,clinical medicine,Different parent,5
+sociology,health sciences,Different parent,5
+sociology,political sciences,Sibling,5
+"agriculture, forestry, and fisheries",environmental engineering,Different parent,4
+animal and dairy science,economics and business,Different parent,4
+basic medicine,physical sciences,Different parent,4
+basic medicine,social geography,Different parent,4
+biological sciences,environmental engineering,Different parent,4
+biological sciences,history and archaeology,Different parent,4
+biological sciences,social geography,Different parent,4
+biological sciences,sociology,Different parent,4
+chemical sciences,"agriculture, forestry, and fisheries",Different parent,4
+chemical sciences,earth and related environmental sciences,Sibling,4
+chemical sciences,sociology,Different parent,4
+clinical medicine,physical sciences,Different parent,4
+computer and information sciences,chemical sciences,Sibling,4
+earth and related environmental sciences,physical sciences,Sibling,4
+economics and business,earth and related environmental sciences,Different parent,4
+economics and business,health sciences,Different parent,4
+educational sciences,sociology,Sibling,4
+"electrical engineering, electronic engineering, information engineering",clinical medicine,Different parent,4
+"electrical engineering, electronic engineering, information engineering",mathematics,Different parent,4
+"electrical engineering, electronic engineering, information engineering",sociology,Different parent,4
+history and archaeology,languages and literature,Sibling,4
+law,political sciences,Sibling,4
+law,sociology,Sibling,4
+materials engineering,social geography,Different parent,4
+mechanical engineering,environmental engineering,Sibling,4
+medical engineering,physical sciences,Different parent,4
+"philosophy, ethics and religion",history and archaeology,Sibling,4
+physical sciences,mechanical engineering,Different parent,4
+political sciences,biological sciences,Different parent,4
+political sciences,"electrical engineering, electronic engineering, information engineering",Different parent,4
+political sciences,environmental engineering,Different parent,4
+psychology,biological sciences,Different parent,4
+psychology,economics and business,Sibling,4
+sociology,biological sciences,Different parent,4
+sociology,history and archaeology,Different parent,4
+sociology,materials engineering,Different parent,4
+sociology,physical sciences,Different parent,4
+sociology,psychology,Sibling,4
+sociology,social geography,Sibling,4
+agricultural biotechnology,environmental engineering,Different parent,3
+"agriculture, forestry, and fisheries",earth and related environmental sciences,Different parent,3
+"agriculture, forestry, and fisheries","electrical engineering, electronic engineering, information engineering",Different parent,3
+animal and dairy science,biological sciences,Different parent,3
+arts,languages and literature,Sibling,3
+biological sciences,mathematics,Sibling,3
+chemical engineering,materials engineering,Sibling,3
+chemical sciences,computer and information sciences,Sibling,3
+chemical sciences,"electrical engineering, electronic engineering, information engineering",Different parent,3
+chemical sciences,health sciences,Different parent,3
+chemical sciences,mechanical engineering,Different parent,3
+civil engineering,biological sciences,Different parent,3
+civil engineering,computer and information sciences,Different parent,3
+civil engineering,"electrical engineering, electronic engineering, information engineering",Sibling,3
+civil engineering,materials engineering,Sibling,3
+clinical medicine,chemical sciences,Different parent,3
+clinical medicine,"electrical engineering, electronic engineering, information engineering",Different parent,3
+computer and information sciences,mechanical engineering,Different parent,3
+earth and related environmental sciences,"agriculture, forestry, and fisheries",Different parent,3
+earth and related environmental sciences,economics and business,Different parent,3
+earth and related environmental sciences,social geography,Different parent,3
+earth and related environmental sciences,sociology,Different parent,3
+economics and business,materials engineering,Different parent,3
+economics and business,mechanical engineering,Different parent,3
+"electrical engineering, electronic engineering, information engineering","agriculture, forestry, and fisheries",Different parent,3
+"electrical engineering, electronic engineering, information engineering",chemical sciences,Different parent,3
+"electrical engineering, electronic engineering, information engineering",economics and business,Different parent,3
+environmental engineering,civil engineering,Sibling,3
+environmental engineering,economics and business,Different parent,3
+environmental engineering,political sciences,Different parent,3
+health sciences,sociology,Different parent,3
+industrial biotechnology,biological sciences,Different parent,3
+languages and literature,biological sciences,Different parent,3
+law,computer and information sciences,Different parent,3
+materials engineering,economics and business,Different parent,3
+mathematics,environmental engineering,Different parent,3
+mathematics,materials engineering,Different parent,3
+mathematics,mechanical engineering,Different parent,3
+mechanical engineering,mathematics,Different parent,3
+nanotechnology,chemical sciences,Different parent,3
+other engineering and technologies,chemical sciences,Different parent,3
+other engineering and technologies,clinical medicine,Different parent,3
+other engineering and technologies,environmental engineering,Sibling,3
+other engineering and technologies,materials engineering,Sibling,3
+"philosophy, ethics and religion",languages and literature,Sibling,3
+"philosophy, ethics and religion",sociology,Different parent,3
+physical sciences,economics and business,Different parent,3
+physical sciences,languages and literature,Different parent,3
+physical sciences,medical biotechnology,Different parent,3
+political sciences,history and archaeology,Different parent,3
+psychology,"electrical engineering, electronic engineering, information engineering",Different parent,3
+social geography,earth and related environmental sciences,Different parent,3
+social geography,materials engineering,Different parent,3
+social geography,mathematics,Different parent,3
+sociology,arts,Different parent,3
+sociology,earth and related environmental sciences,Different parent,3
+sociology,law,Sibling,3
+agricultural biotechnology,chemical sciences,Different parent,2
+"agriculture, forestry, and fisheries",chemical sciences,Different parent,2
+"agriculture, forestry, and fisheries",computer and information sciences,Different parent,2
+"agriculture, forestry, and fisheries",history and archaeology,Different parent,2
+"agriculture, forestry, and fisheries",physical sciences,Different parent,2
+arts,computer and information sciences,Different parent,2
+arts,physical sciences,Different parent,2
+arts,social geography,Different parent,2
+biological sciences,earth and related environmental sciences,Sibling,2
+biological sciences,languages and literature,Different parent,2
+biological sciences,materials engineering,Different parent,2
+biological sciences,psychology,Different parent,2
+chemical sciences,economics and business,Different parent,2
+chemical sciences,medical biotechnology,Different parent,2
+civil engineering,earth and related environmental sciences,Different parent,2
+clinical medicine,materials engineering,Different parent,2
+computer and information sciences,languages and literature,Different parent,2
+computer and information sciences,political sciences,Different parent,2
+computer and information sciences,psychology,Different parent,2
+earth and related environmental sciences,history and archaeology,Different parent,2
+economics and business,basic medicine,Different parent,2
+economics and business,civil engineering,Different parent,2
+economics and business,clinical medicine,Different parent,2
+economics and business,history and archaeology,Different parent,2
+economics and business,other engineering and technologies,Different parent,2
+economics and business,political sciences,Sibling,2
+educational sciences,economics and business,Sibling,2
+"electrical engineering, electronic engineering, information engineering",basic medicine,Different parent,2
+"electrical engineering, electronic engineering, information engineering",health sciences,Different parent,2
+"electrical engineering, electronic engineering, information engineering",materials engineering,Sibling,2
+"electrical engineering, electronic engineering, information engineering",political sciences,Different parent,2
+environmental biotechnology,chemical sciences,Different parent,2
+environmental engineering,mathematics,Different parent,2
+environmental engineering,sociology,Different parent,2
+health sciences,"agriculture, forestry, and fisheries",Different parent,2
+health sciences,history and archaeology,Different parent,2
+health sciences,psychology,Different parent,2
+history and archaeology,earth and related environmental sciences,Different parent,2
+history and archaeology,political sciences,Different parent,2
+history and archaeology,sociology,Different parent,2
+industrial biotechnology,"agriculture, forestry, and fisheries",Different parent,2
+industrial biotechnology,chemical sciences,Different parent,2
+industrial biotechnology,computer and information sciences,Different parent,2
+industrial biotechnology,materials engineering,Sibling,2
+languages and literature,computer and information sciences,Different parent,2
+languages and literature,psychology,Different parent,2
+languages and literature,sociology,Different parent,2
+mathematics,basic medicine,Different parent,2
+mathematics,biological sciences,Sibling,2
+mathematics,chemical sciences,Sibling,2
+mathematics,"electrical engineering, electronic engineering, information engineering",Different parent,2
+mechanical engineering,chemical sciences,Different parent,2
+mechanical engineering,economics and business,Different parent,2
+media and communications,computer and information sciences,Different parent,2
+medical biotechnology,health sciences,Sibling,2
+medical biotechnology,physical sciences,Different parent,2
+medical engineering,biological sciences,Different parent,2
+medical engineering,computer and information sciences,Different parent,2
+medical engineering,"electrical engineering, electronic engineering, information engineering",Sibling,2
+nanotechnology,"electrical engineering, electronic engineering, information engineering",Sibling,2
+other engineering and technologies,animal and dairy science,Different parent,2
+other engineering and technologies,basic medicine,Different parent,2
+other engineering and technologies,biological sciences,Different parent,2
+other engineering and technologies,computer and information sciences,Different parent,2
+other engineering and technologies,economics and business,Different parent,2
+other engineering and technologies,"electrical engineering, electronic engineering, information engineering",Sibling,2
+other engineering and technologies,mechanical engineering,Sibling,2
+other engineering and technologies,sociology,Different parent,2
+"philosophy, ethics and religion",computer and information sciences,Different parent,2
+"philosophy, ethics and religion",political sciences,Different parent,2
+physical sciences,environmental engineering,Different parent,2
+physical sciences,health sciences,Different parent,2
+physical sciences,sociology,Different parent,2
+political sciences,health sciences,Different parent,2
+political sciences,languages and literature,Different parent,2
+social geography,chemical sciences,Different parent,2
+social geography,physical sciences,Different parent,2
+sociology,"agriculture, forestry, and fisheries",Different parent,2
+sociology,basic medicine,Different parent,2
+sociology,languages and literature,Different parent,2
+veterinary sciences,basic medicine,Different parent,2
+"agriculture, forestry, and fisheries",animal and dairy science,Sibling,1
+"agriculture, forestry, and fisheries",basic medicine,Different parent,1
+"agriculture, forestry, and fisheries",civil engineering,Different parent,1
+"agriculture, forestry, and fisheries",economics and business,Different parent,1
+"agriculture, forestry, and fisheries",materials engineering,Different parent,1
+"agriculture, forestry, and fisheries",sociology,Different parent,1
+animal and dairy science,clinical medicine,Different parent,1
+animal and dairy science,computer and information sciences,Different parent,1
+animal and dairy science,environmental engineering,Different parent,1
+animal and dairy science,health sciences,Different parent,1
+animal and dairy science,history and archaeology,Different parent,1
+animal and dairy science,materials engineering,Different parent,1
+arts,biological sciences,Different parent,1
+arts,earth and related environmental sciences,Different parent,1
+arts,sociology,Different parent,1
+basic medicine,economics and business,Different parent,1
+basic medicine,psychology,Different parent,1
+basic medicine,sociology,Different parent,1
+biological sciences,other engineering and technologies,Different parent,1
+biological sciences,political sciences,Different parent,1
+chemical engineering,"agriculture, forestry, and fisheries",Different parent,1
+chemical engineering,biological sciences,Different parent,1
+chemical engineering,computer and information sciences,Different parent,1
+chemical engineering,economics and business,Different parent,1
+chemical engineering,social geography,Different parent,1
+chemical sciences,animal and dairy science,Different parent,1
+chemical sciences,history and archaeology,Different parent,1
+chemical sciences,mathematics,Sibling,1
+chemical sciences,other engineering and technologies,Different parent,1
+chemical sciences,psychology,Different parent,1
+civil engineering,chemical sciences,Different parent,1
+civil engineering,clinical medicine,Different parent,1
+civil engineering,mathematics,Different parent,1
+civil engineering,sociology,Different parent,1
+clinical medicine,civil engineering,Different parent,1
+clinical medicine,economics and business,Different parent,1
+clinical medicine,environmental engineering,Different parent,1
+clinical medicine,mathematics,Different parent,1
+clinical medicine,medical biotechnology,Sibling,1
+clinical medicine,social geography,Different parent,1
+computer and information sciences,"agriculture, forestry, and fisheries",Different parent,1
+computer and information sciences,arts,Different parent,1
+computer and information sciences,civil engineering,Different parent,1
+computer and information sciences,history and archaeology,Different parent,1
+earth and related environmental sciences,basic medicine,Different parent,1
+earth and related environmental sciences,clinical medicine,Different parent,1
+earth and related environmental sciences,"electrical engineering, electronic engineering, information engineering",Different parent,1
+earth and related environmental sciences,health sciences,Different parent,1
+earth and related environmental sciences,mathematics,Sibling,1
+earth and related environmental sciences,"philosophy, ethics and religion",Different parent,1
+economics and business,law,Sibling,1
+economics and business,mathematics,Different parent,1
+economics and business,medical biotechnology,Different parent,1
+economics and business,physical sciences,Different parent,1
+educational sciences,clinical medicine,Different parent,1
+educational sciences,health sciences,Different parent,1
+educational sciences,languages and literature,Different parent,1
+educational sciences,mathematics,Different parent,1
+educational sciences,psychology,Sibling,1
+"electrical engineering, electronic engineering, information engineering",arts,Different parent,1
+"electrical engineering, electronic engineering, information engineering",civil engineering,Sibling,1
+"electrical engineering, electronic engineering, information engineering",law,Different parent,1
+"electrical engineering, electronic engineering, information engineering","philosophy, ethics and religion",Different parent,1
+"electrical engineering, electronic engineering, information engineering",psychology,Different parent,1
+environmental biotechnology,clinical medicine,Different parent,1
+environmental biotechnology,social geography,Different parent,1
+environmental engineering,animal and dairy science,Different parent,1
+environmental engineering,basic medicine,Different parent,1
+environmental engineering,other engineering and technologies,Sibling,1
+health sciences,earth and related environmental sciences,Different parent,1
+health sciences,economics and business,Different parent,1
+health sciences,"electrical engineering, electronic engineering, information engineering",Different parent,1
+health sciences,environmental engineering,Different parent,1
+health sciences,other engineering and technologies,Different parent,1
+health sciences,physical sciences,Different parent,1
+history and archaeology,"agriculture, forestry, and fisheries",Different parent,1
+history and archaeology,economics and business,Different parent,1
+history and archaeology,law,Different parent,1
+history and archaeology,materials engineering,Different parent,1
+history and archaeology,"philosophy, ethics and religion",Sibling,1
+industrial biotechnology,basic medicine,Different parent,1
+industrial biotechnology,clinical medicine,Different parent,1
+industrial biotechnology,economics and business,Different parent,1
+languages and literature,arts,Sibling,1
+languages and literature,basic medicine,Different parent,1
+languages and literature,clinical medicine,Different parent,1
+languages and literature,economics and business,Different parent,1
+languages and literature,educational sciences,Different parent,1
+languages and literature,materials engineering,Different parent,1
+languages and literature,mathematics,Different parent,1
+languages and literature,"philosophy, ethics and religion",Sibling,1
+languages and literature,physical sciences,Different parent,1
+languages and literature,political sciences,Different parent,1
+law,earth and related environmental sciences,Different parent,1
+law,"electrical engineering, electronic engineering, information engineering",Different parent,1
+law,history and archaeology,Different parent,1
+materials engineering,mathematics,Different parent,1
+materials engineering,medical biotechnology,Different parent,1
+materials engineering,nanotechnology,Sibling,1
+mathematics,clinical medicine,Different parent,1
+mathematics,earth and related environmental sciences,Sibling,1
+mathematics,health sciences,Different parent,1
+mathematics,psychology,Different parent,1
+mechanical engineering,biological sciences,Different parent,1
+mechanical engineering,earth and related environmental sciences,Different parent,1
+mechanical engineering,medical biotechnology,Different parent,1
+mechanical engineering,sociology,Different parent,1
+media and communications,biological sciences,Different parent,1
+media and communications,languages and literature,Different parent,1
+media and communications,mechanical engineering,Different parent,1
+media and communications,political sciences,Sibling,1
+medical biotechnology,"agriculture, forestry, and fisheries",Different parent,1
+medical biotechnology,chemical sciences,Different parent,1
+medical biotechnology,environmental engineering,Different parent,1
+medical biotechnology,materials engineering,Different parent,1
+medical biotechnology,mathematics,Different parent,1
+medical engineering,basic medicine,Different parent,1
+medical engineering,economics and business,Different parent,1
+medical engineering,materials engineering,Sibling,1
+medical engineering,mathematics,Different parent,1
+nanotechnology,biological sciences,Different parent,1
+nanotechnology,clinical medicine,Different parent,1
+nanotechnology,economics and business,Different parent,1
+nanotechnology,social geography,Different parent,1
+nanotechnology,sociology,Different parent,1
+other engineering and technologies,health sciences,Different parent,1
+other engineering and technologies,history and archaeology,Different parent,1
+other engineering and technologies,medical biotechnology,Different parent,1
+other humanities,arts,Sibling,1
+other humanities,languages and literature,Sibling,1
+other humanities,sociology,Different parent,1
+other medical sciences,law,Different parent,1
+"philosophy, ethics and religion",arts,Sibling,1
+"philosophy, ethics and religion",mechanical engineering,Different parent,1
+physical sciences,educational sciences,Different parent,1
+physical sciences,"philosophy, ethics and religion",Different parent,1
+political sciences,law,Sibling,1
+political sciences,materials engineering,Different parent,1
+political sciences,mathematics,Different parent,1
+political sciences,mechanical engineering,Different parent,1
+political sciences,social geography,Sibling,1
+psychology,earth and related environmental sciences,Different parent,1
+psychology,health sciences,Different parent,1
+psychology,mathematics,Different parent,1
+psychology,mechanical engineering,Different parent,1
+psychology,"philosophy, ethics and religion",Different parent,1
+psychology,social geography,Sibling,1
+psychology,sociology,Sibling,1
+social geography,economics and business,Sibling,1
+social geography,sociology,Sibling,1
+sociology,chemical sciences,Different parent,1
+sociology,educational sciences,Sibling,1
+sociology,environmental engineering,Different parent,1
+sociology,mechanical engineering,Different parent,1
+sociology,medical biotechnology,Different parent,1
+veterinary sciences,animal and dairy science,Sibling,1
+veterinary sciences,earth and related environmental sciences,Different parent,1
