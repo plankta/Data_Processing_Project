@@ -2,7 +2,7 @@
 
 We predict one EuroSciVoc research category from the abstract of a Horizon 2020 project. The primary task has 39 level-2 categories. A six-class level-1 control tests how the results change when the target is broader. On the shared level-2 test set, fine-tuned BERT had the highest observed macro-F1 (0.3775), followed by TF-IDF with logistic regression (0.3636). The paired interval for this difference includes zero. At level 1, the corresponding advantage was 0.0748 macro-F1, with a 95% interval of [0.0549, 0.0951].
 
-The extension asks how much of a project’s full category set an abstract classifier can recover. On the same held-out projects, switching from one TF-IDF prediction to independent category classifiers raised multi-label micro-F1 from 0.4678 to 0.6532.
+The extension asks how much of a project’s full category set an abstract classifier can recover. On the same held-out projects, switching from one TF-IDF prediction to independent category classifiers raised multi-label micro-F1 from 0.4679 to 0.6530.
 
 ## Data, target and exploratory analysis
 
@@ -96,11 +96,11 @@ The selected level-2 settings are listed alongside the test results below. The B
 | Model | Input | Selected level-2 setting | Level-2 validation macro-F1 | Level-2 test accuracy | Level-2 test macro-F1 | Level-1 test accuracy | Level-1 test macro-F1 |
 |---|---|---|---:|---:|---:|---:|---:|
 | Majority baseline | Training class frequencies | Most frequent class | 0.0050 | 10.84% | 0.0050 | 39.16% | 0.0938 |
-| Logistic regression | TF-IDF | C = 10 | 0.3591 | 50.85% | 0.3639 | 66.24% | 0.6112 |
+| Logistic regression | TF-IDF | C = 10 | 0.3591 | 50.85% | 0.3636 | 66.24% | 0.6112 |
 | Logistic regression | Word2Vec | C = 0.1 | 0.2964 | 45.54% | 0.3059 | 64.55% | 0.5879 |
 | Logistic regression | Frozen BERT | C = 1 | 0.3102 | 45.83% | 0.3221 | 63.57% | 0.5738 |
-| PyTorch MLP | TF-IDF | 128 units, epoch 9 | 0.3464 | 49.56% | 0.3519 | — | — |
-| PyTorch MLP | Word2Vec | 128 units, epoch 7 | 0.2985 | 46.08% | 0.2985 | — | — |
+| PyTorch MLP | TF-IDF | 128 units, epoch 9 | 0.3498 | 49.56% | 0.3532 | — | — |
+| PyTorch MLP | Word2Vec | 128 units, epoch 9 | 0.2988 | 46.08% | 0.2985 | — | — |
 | PyTorch MLP | Frozen BERT | 128 units, epoch 7 | 0.2510 | 43.18% | 0.2403 | — | — |
 | Fine-tuned BERT | Raw abstracts | 5e-5, epoch 2 | **0.3807** | **58.88%** | **0.3775** | **72.37%** | **0.6860** |
 
@@ -117,7 +117,7 @@ We estimated test-set uncertainty with 3,000 paired bootstrap draws over 4,793 a
 | 2 | TF-IDF − frozen BERT, both logistic regression | +0.0418 | [+0.0196, +0.0652] |
 | 2 | Word2Vec − frozen BERT, both logistic regression | −0.0162 | [−0.0366, +0.0048] |
 | 2 | Logistic regression − MLP, both TF-IDF | +0.0120 | [−0.0031, +0.0267] |
-| 1 | Fine-tuned BERT − TF-IDF logistic regression | +0.0748 | [+0.0535, +0.0938] |
+| 1 | Fine-tuned BERT − TF-IDF logistic regression | +0.0735 | [+0.0535, +0.0938] |
 | 1 | TF-IDF − Word2Vec, both logistic regression | +0.0233 | [+0.0025, +0.0444] |
 | 1 | TF-IDF − frozen BERT, both logistic regression | +0.0373 | [+0.0170, +0.0593] |
 | 1 | Word2Vec − frozen BERT, both logistic regression | +0.0141 | [−0.0062, +0.0348] |
@@ -174,15 +174,15 @@ The first valid code defines a reproducible single-label target, but 67.8% of th
 
 | Method | Selected setting | Test micro-F1 | Test macro-F1 | Exact set match | Mean labels predicted |
 |---|---|---:|---:|---:|---:|
-| A. Single-label, top 1 | C = 10 | 0.4678 | 0.3092 | 20.02% | 1.00 |
+| A. Single-label, top 1 | C = 10 | 0.4679 | 0.3092 | 20.02% | 1.00 |
 | B. Single-label, threshold | C = 10, threshold 0.10 | 0.5595 | 0.4117 | 16.81% | 1.96 |
-| C. One-vs-rest | C = 4, threshold 0.30 | **0.6532** | **0.5250** | **23.44%** | 2.02 |
+| C. One-vs-rest | C = 4, threshold 0.30 | **0.6530** | **0.5250** | **23.44%** | 2.02 |
 
 Micro-F1 pools the individual category decisions. Macro-F1 weights each category equally. Exact match requires the entire set to agree. B recovers more true categories than A at the cost of more imperfect sets. C improves all three measures over A and B. The 95% paired bootstrap interval for C minus A in micro-F1 is [0.1775, 0.1939]. This extension resamples individual test projects (1,000 draws), whereas the core comparison resamples abstract groups.
 
 | Evaluation using only the top prediction | First-label accuracy | First-label macro-F1 | Top prediction matches any recorded label |
 |---|---:|---:|---:|
-| A. Single-label logistic regression | 50.85% | 0.3639 | 75.04% |
+| A. Single-label logistic regression | 50.85% | 0.3636 | 75.04% |
 | C. One-vs-rest | 49.83% | 0.3581 | 83.05% |
 
 C’s gain depends on the objective. Its top choice agrees less often with the designated first label, but more often with at least one recorded category. A single shared threshold also trades recall against extra predictions differently across rare and frequent categories. The category vocabulary in this notebook is enumerated from the supplied annotations across splits. This is a fixed-category experiment and does not evaluate discovery of unseen categories.
