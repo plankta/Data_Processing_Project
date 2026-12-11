@@ -1,6 +1,6 @@
 # Classifying Horizon 2020 project abstracts with EuroSciVoc
 
-We predict one EuroSciVoc research category from the abstract of a Horizon 2020 project. The primary task has 39 level-2 categories. A six-class level-1 control tests how the results change when the target is broader. On the shared level-2 test set, fine-tuned BERT had the highest observed macro-F1 (0.3775), followed by TF-IDF with logistic regression (0.3636). The paired interval for this difference includes zero. At level 1, the corresponding advantage was 0.0748 macro-F1, with a 95% interval of [0.0549, 0.0951].
+We predict one EuroSciVoc research category from the abstract of a Horizon 2020 project. The primary task has 39 level-2 categories. A six-class level-1 control tests how the results change when the target is broader. On the shared level-2 test set, fine-tuned BERT had the highest observed macro-F1 (0.3775), followed by TF-IDF with logistic regression (0.3636). The paired interval for this difference includes zero. At level 1, the corresponding advantage was 0.0735 macro-F1, with a 95% interval of [0.0535, 0.0938].
 
 The extension asks how much of a project’s full category set an abstract classifier can recover. On the same held-out projects, switching from one TF-IDF prediction to independent category classifiers raised multi-label micro-F1 from 0.4679 to 0.6530.
 
@@ -53,7 +53,15 @@ The median abstract has 276 whitespace-delimited words. The middle half ranges f
 
 ![Labeled project counts by coordinator country code](figures/coordinator_countries.png)
 
-For exploratory term counts, we used lowercase words of at least three letters from training abstracts, excluding the WordCloud stop-word list. The most frequent terms included *will* (77,969), *project* (26,135) and *new* (20,268). The notebook prints one training excerpt per level-2 category and shows the full field, missingness and class tables. The exploratory term counts use a simpler tokenizer than the modeling pipeline.
+For exploratory term counts, we used lowercase words of at least three letters from training abstracts, excluding the WordCloud stop-word list. The three most frequent terms are shown below.
+
+| Training term | Occurrences |
+|---|---:|
+| will | 77,969 |
+| project | 26,135 |
+| new | 20,268 |
+
+The notebook prints one training excerpt per level-2 category and shows the full field, missingness and class tables. The exploratory term counts use a simpler tokenizer than the modeling pipeline.
 
 ![Word cloud built from the training abstracts](figures/training_abstract_word_cloud.png)
 
@@ -75,8 +83,8 @@ Accuracy measures agreement with the reference label across projects. Macro-F1 a
 
 | Representation | Implementation |
 |---|---|
-| TF-IDF | spaCy `en_core_web_sm` provides tokenization, English stop-word filtering and lemmatization of alphabetic tokens. The cleaner lowercases tokens, keeps alphanumeric tokens of at least two characters and drops pure numbers. A tokenizer rule preserves contiguous letter–number tokens such as `H2O`. The vectorizer uses unigrams, `min_df=5`, `max_df=0.50`, sublinear term frequency (`1 + log(count)`) and L2 normalization. The fitted vocabulary contains 17,641 terms. |
-| Word2Vec | Gensim skip-gram learns 200-dimensional word vectors from the same cleaned training corpus with context window 5, minimum token count 5, 5 epochs, one worker and seed 42. Each abstract is the mean of its known token vectors. Unknown tokens are skipped, with an all-zero vector before scaling when no tokens have vectors. The training vocabulary contains 23,919 terms. The unknown-token rate was 2.74% on training and 3.77% on validation, with zero vectorless abstracts in either split. A training-fitted standard scaler transforms the document means. |
+| TF-IDF | spaCy `en_core_web_sm` provides tokenization, English stop-word filtering and lemmatization of alphabetic tokens. The cleaner lowercases tokens, keeps alphanumeric tokens of at least two characters and drops pure numbers. A tokenizer rule preserves contiguous letter–number tokens such as `H2O`. The vectorizer uses unigrams, `min_df=5`, `max_df=0.50`, sublinear term frequency (`1 + log(count)`) and L2 normalization. The fitted vocabulary contains 17,633 terms. |
+| Word2Vec | Gensim skip-gram learns 200-dimensional word vectors from the same cleaned training corpus with context window 5, minimum token count 5, 5 epochs, one worker and seed 42. Each abstract is the mean of its known token vectors. Unknown tokens are skipped, with an all-zero vector before scaling when no tokens have vectors. The training vocabulary contains 23,913 terms. The unknown-token rate was 2.74% on training and 3.77% on validation, with zero vectorless abstracts in either split. A training-fitted standard scaler transforms the document means. |
 | Frozen BERT | The pretrained `bert-base-uncased` encoder processes the raw abstracts in batches of 8 with dynamic padding and right truncation at 512 positions including special tokens. The 768-dimensional document vector is the mean of the final hidden vectors at content positions. Padding and special tokens are masked. The encoder weights remain fixed. |
 
 | Model | Validation search and fixed settings |
@@ -96,11 +104,11 @@ The selected level-2 settings are listed alongside the test results below. The B
 | Model | Input | Selected level-2 setting | Level-2 validation macro-F1 | Level-2 test accuracy | Level-2 test macro-F1 | Level-1 test accuracy | Level-1 test macro-F1 |
 |---|---|---|---:|---:|---:|---:|---:|
 | Majority baseline | Training class frequencies | Most frequent class | 0.0050 | 10.84% | 0.0050 | 39.16% | 0.0938 |
-| Logistic regression | TF-IDF | C = 10 | 0.3591 | 50.85% | 0.3636 | 66.24% | 0.6112 |
-| Logistic regression | Word2Vec | C = 0.1 | 0.2964 | 45.54% | 0.3059 | 64.55% | 0.5879 |
-| Logistic regression | Frozen BERT | C = 1 | 0.3102 | 45.83% | 0.3221 | 63.57% | 0.5738 |
-| PyTorch MLP | TF-IDF | 128 units, epoch 9 | 0.3498 | 49.56% | 0.3532 | — | — |
-| PyTorch MLP | Word2Vec | 128 units, epoch 9 | 0.2988 | 46.08% | 0.2985 | — | — |
+| Logistic regression | TF-IDF | C = 10 | 0.3579 | 50.85% | 0.3636 | 66.14% | 0.6124 |
+| Logistic regression | Word2Vec | C = 0.1 | 0.3025 | 45.81% | 0.3047 | 65.14% | 0.5844 |
+| Logistic regression | Frozen BERT | C = 1 | 0.3106 | 45.89% | 0.3218 | 63.64% | 0.5743 |
+| PyTorch MLP | TF-IDF | 128 units, epoch 9 | 0.3498 | 49.23% | 0.3532 | — | — |
+| PyTorch MLP | Word2Vec | 128 units, epoch 9 | 0.2988 | 46.73% | 0.2985 | — | — |
 | PyTorch MLP | Frozen BERT | 128 units, epoch 7 | 0.2510 | 43.18% | 0.2403 | — | — |
 | Fine-tuned BERT | Raw abstracts | 5e-5, epoch 2 | **0.3807** | **58.88%** | **0.3775** | **72.37%** | **0.6860** |
 
@@ -108,19 +116,19 @@ For the level-1 control, we trained a new six-class BERT model from the pretrain
 
 ![Level-2 test macro-F1 for the baseline and all model–representation combinations](figures/l2_test_macro_f1.png)
 
-We estimated test-set uncertainty with 3,000 paired bootstrap draws over 4,793 abstract groups. Each draw uses the same resampled groups for both models. We calculate percentile intervals for the difference A − B and consider the sign distinguishable on this test set when its interval excludes zero. The distances from the observed differences to the interval bound toward zero are about 0.015–0.024 macro-F1 points for these comparisons. This quantifies test-sample uncertainty for the fitted models. We used one training seed.
+We estimated test-set uncertainty with 3,000 paired bootstrap draws over 4,793 abstract groups. Each draw uses the same resampled groups for both models. We calculate percentile intervals for the difference A − B and consider the sign distinguishable on this test set when its interval excludes zero. The distances from the observed differences to the interval bound toward zero are about 0.016–0.023 macro-F1 points for these comparisons. This quantifies test-sample uncertainty for the fitted models. We used one training seed.
 
 | Level | Comparison (A − B) | Difference in macro-F1 | Paired 95% interval |
 |---|---|---:|---:|
-| 2 | Fine-tuned BERT − TF-IDF logistic regression | +0.0136 | [−0.0076, +0.0355] |
-| 2 | TF-IDF − Word2Vec, both logistic regression | +0.0580 | [+0.0340, +0.0803] |
-| 2 | TF-IDF − frozen BERT, both logistic regression | +0.0418 | [+0.0196, +0.0652] |
-| 2 | Word2Vec − frozen BERT, both logistic regression | −0.0162 | [−0.0366, +0.0048] |
-| 2 | Logistic regression − MLP, both TF-IDF | +0.0120 | [−0.0031, +0.0267] |
+| 2 | Fine-tuned BERT − TF-IDF logistic regression | +0.0139 | [−0.0073, +0.0357] |
+| 2 | TF-IDF − Word2Vec, both logistic regression | +0.0589 | [+0.0363, +0.0790] |
+| 2 | TF-IDF − frozen BERT, both logistic regression | +0.0418 | [+0.0194, +0.0650] |
+| 2 | Word2Vec − frozen BERT, both logistic regression | −0.0171 | [−0.0385, +0.0055] |
+| 2 | Logistic regression − MLP, both TF-IDF | +0.0104 | [−0.0053, +0.0259] |
 | 1 | Fine-tuned BERT − TF-IDF logistic regression | +0.0735 | [+0.0535, +0.0938] |
-| 1 | TF-IDF − Word2Vec, both logistic regression | +0.0233 | [+0.0025, +0.0444] |
-| 1 | TF-IDF − frozen BERT, both logistic regression | +0.0373 | [+0.0170, +0.0593] |
-| 1 | Word2Vec − frozen BERT, both logistic regression | +0.0141 | [−0.0062, +0.0348] |
+| 1 | TF-IDF − Word2Vec, both logistic regression | +0.0281 | [+0.0075, +0.0495] |
+| 1 | TF-IDF − frozen BERT, both logistic regression | +0.0381 | [+0.0178, +0.0593] |
+| 1 | Word2Vec − frozen BERT, both logistic regression | +0.0100 | [−0.0106, +0.0312] |
 
 Fine-tuned BERT's level-2 test accuracy was 8.03 percentage points above the TF-IDF logistic model. Its macro-F1 lead was smaller, and the paired interval crosses zero. The same applies to the TF-IDF logistic regression and MLP macro-F1 gap. Among fixed representations with logistic regression, TF-IDF led at both levels, with positive intervals against each of the other two. Frozen BERT and Word2Vec exchanged second and third place at level 1, and both intervals for that comparison cross zero.
 
@@ -152,7 +160,15 @@ The same zero recall has different evidential weight for chemical engineering (2
 | Different level-1 parent | 1,300 / 1,972 | 65.92% of errors |
 | Prediction matches another recorded level-2 category of the project | 1,055 / 1,972 | 53.50% of errors |
 
-The alternative-label check is independent of the parent breakdown. The most common directed confusion was biological sciences → basic medicine (36 projects). The reverse direction accounted for 31 more. Basic medicine → clinical medicine was a frequent sibling confusion (29 projects). More than half of all first-label errors recovered another recorded field for that project. These predictions are counted as errors under the required first-label scoring rule.
+The alternative-label check is independent of the parent breakdown. The table gives absolute project counts for three of the most frequent directed confusions.
+
+| Reference category | Predicted category | Test projects |
+|---|---|---:|
+| Biological sciences | Basic medicine | 36 |
+| Basic medicine | Biological sciences | 31 |
+| Basic medicine | Clinical medicine | 29 |
+
+More than half of all first-label errors recovered another recorded field for that project. These predictions are counted as errors under the required first-label scoring rule.
 
 [Parent breakdown](results_44/hierarchy_errors.csv) · [Directed confusion pairs](results_44/level2_error_pairs.csv)
 
@@ -174,16 +190,16 @@ The first valid code defines a reproducible single-label target, but 67.8% of th
 
 | Method | Selected setting | Test micro-F1 | Test macro-F1 | Exact set match | Mean labels predicted |
 |---|---|---:|---:|---:|---:|
-| A. Single-label, top 1 | C = 10 | 0.4679 | 0.3092 | 20.02% | 1.00 |
-| B. Single-label, threshold | C = 10, threshold 0.10 | 0.5595 | 0.4117 | 16.81% | 1.96 |
-| C. One-vs-rest | C = 4, threshold 0.30 | **0.6530** | **0.5250** | **23.44%** | 2.02 |
+| A. Single-label, top 1 | C = 10 | 0.4679 | 0.3087 | 20.00% | 1.00 |
+| B. Single-label, threshold | C = 10, threshold 0.10 | 0.5595 | 0.4118 | 16.76% | 1.96 |
+| C. One-vs-rest | C = 4, threshold 0.30 | **0.6530** | **0.5250** | **23.44%** | 2.03 |
 
-Micro-F1 pools the individual category decisions. Macro-F1 weights each category equally. Exact match requires the entire set to agree. B recovers more true categories than A at the cost of more imperfect sets. C improves all three measures over A and B. The 95% paired bootstrap interval for C minus A in micro-F1 is [0.1775, 0.1939]. This extension resamples individual test projects (1,000 draws), whereas the core comparison resamples abstract groups.
+Micro-F1 pools the individual category decisions. Macro-F1 weights each category equally. Exact match requires the entire set to agree. B recovers more true categories than A at the cost of more imperfect sets. C improves all three measures over A and B. The 95% paired bootstrap interval for C minus A in micro-F1 is [0.1770, 0.1936]. This extension resamples individual test projects (1,000 draws), whereas the core comparison resamples abstract groups.
 
 | Evaluation using only the top prediction | First-label accuracy | First-label macro-F1 | Top prediction matches any recorded label |
 |---|---:|---:|---:|
-| A. Single-label logistic regression | 50.85% | 0.3636 | 75.04% |
-| C. One-vs-rest | 49.83% | 0.3581 | 83.05% |
+| A. Single-label logistic regression | 50.85% | 0.3636 | 75.06% |
+| C. One-vs-rest | 49.73% | 0.3579 | 82.99% |
 
 C’s gain depends on the objective. Its top choice agrees less often with the designated first label, but more often with at least one recorded category. A single shared threshold also trades recall against extra predictions differently across rare and frequent categories. The category vocabulary in this notebook is enumerated from the supplied annotations across splits. This is a fixed-category experiment and does not evaluate discovery of unseen categories.
 
